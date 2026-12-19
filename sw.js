@@ -1,6 +1,6 @@
 // Keeps the app working without internet. Online, it always fetches the newest version first,
 // so an update reaches the phone the next time the app is opened. Offline, it uses the saved copy.
-const CACHE = 'diary-202612182124';
+const CACHE = 'diary-202612192052';
 const FILES = ['./', './index.html', './app.js', './app.css', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {

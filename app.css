@@ -33,3 +33,5 @@
 .asana-tabs button.on{background:var(--blue);border-color:var(--blue);color:#fff}
 .settings-view .title-row{margin:8px 4px 2px}.settings-view .title-row .page-title{font-size:30px}
 .moved-text{margin:8px 4px 12px;font-size:17px;line-height:1.4}.moved-steps{margin:0 4px;padding-left:22px;font-size:16px;line-height:1.45;color:var(--text)}.moved-steps li{margin:6px 0}
+
+.label{padding:20px 16px 6px 4px;color:var(--sec);color:color-mix(in srgb,var(--sec) 60%,var(--text));font-size:16px;font-weight:600}
